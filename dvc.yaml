@@ -1,0 +1,8 @@
+stages:
+  preprocess:
+    cmd: python process.py
+    deps:
+    - data.csv
+    - process.py
+    outs:
+    - processed.csv

@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = /Users/niranjan/Desktop/Niranjan/dvc_remote_storage
